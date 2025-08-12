@@ -14,3 +14,7 @@
 .cxx
 local.properties
 /.idea
+google-services.json
+gradlew
+gradlew.bat
+gradle
